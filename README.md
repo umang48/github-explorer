@@ -98,6 +98,15 @@ src/
 ├── services/
 │   └── githubApi.js           # GitHub API integration
 ├── App.jsx                    # Main application component
+```
+
+## Developer
+
+This project is developed by [Umang Prajapati](https://phptutorialpoints.in/).
+
+- **GitHub Repository**: [https://github.com/umang48/github-explorer](https://github.com/umang48/github-explorer)
+- **Live Demo**: [https://github-explorer.phptutorialpoints.in/](https://github-explorer.phptutorialpoints.in/)
+- **Developer Website**: [https://phptutorialpoints.in/](https://phptutorialpoints.in/)
 ├── index.css                  # Global styles
 └── main.jsx                   # Application entry point
 ```
